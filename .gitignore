@@ -1,3 +1,8 @@
 node_modules
 /dist
 .DS_Store
+.netlify
+tsconfig.tsbuildinfo
+
+# Local Netlify folder
+.netlify
